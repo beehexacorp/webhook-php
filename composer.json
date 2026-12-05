@@ -4,7 +4,7 @@
     "version": "v1.2.3",
     "description": "Webhook library for Beehexa packages",
     "keywords": ["beehexa","webhook","library","hexasync"],
-    "homepage": "https://www.beehexa.com/",
+    "homepage": "https://www.beehexa.com/resources/open-source/webhook-php/",
     "license": "MIT",
     "authors": [
         {
@@ -23,7 +23,8 @@
         "psr/container": "^1.0"
     },
     "support": {
-        "forum": "https://www.beehexa.com/"
+        "forum": "https://www.beehexa.com/",
+        "docs": "https://www.beehexa.com/resources/open-source/webhook-php/"
     },
     "autoload": {
         "psr-4": {
