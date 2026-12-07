@@ -2,7 +2,7 @@
     "name": "beehexa/webhook-php",
     "type": "library",
     "version": "v1.2.4",
-    "description": "Webhook library for Beehexa packages",
+    "description": "PHP library that pushes a message to a webhook endpoint through a generic or Slack channel. Used by the Magento 2 webhook module.",
     "keywords": ["beehexa","webhook","library","hexasync"],
     "homepage": "https://www.beehexa.com/resources/open-source/webhook-php/",
     "license": "MIT",
