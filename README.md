@@ -55,6 +55,13 @@ To post to your own receiver instead, use `Beehexa\WebhookPhp\Hook\Strategy\Defa
 
 Part of [Beehexa's open-source work](https://www.beehexa.com/resources/open-source/webhook-php/).
 
+## About Beehexa
+
+[Beehexa](https://www.beehexa.com/) builds HexaSync, an integration platform that keeps
+e-commerce stores in sync with ERP, CRM, POS and accounting systems.
+
+**[Company profile](https://www.beehexa.com/resources/slides/company-profile/)** · [Website](https://www.beehexa.com/) · support@beehexa.com
+
 ## License
 
 [MIT](LICENSE)
